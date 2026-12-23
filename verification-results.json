@@ -1,0 +1,69 @@
+{
+  "verification_date": "2026-12-23",
+  "scope": "Source-based isolated checks and source-derived static/database review; not a production or physical-device test.",
+  "cases": [
+    {
+      "id": "smart-house",
+      "method": "Two unchanged recovered Arduino sketches compiled as host C++ with mocked serial and digital/analog I/O.",
+      "web_service_sketch": {
+        "passed": 13,
+        "total": 13
+      },
+      "smart_house_sketch": {
+        "passed": 9,
+        "total": 11,
+        "known_defects_reproduced": 2
+      },
+      "hardware_verified": false,
+      "legacy_server_verified": false
+    },
+    {
+      "id": "indoor-positioning",
+      "method": "Recovered Swing GUI compiled; offline headless adapter, synthetic positions, network worker disabled.",
+      "passed": 5,
+      "total": 5,
+      "positions": [
+        [
+          100,
+          80
+        ],
+        [
+          220,
+          150
+        ],
+        [
+          380,
+          240
+        ]
+      ],
+      "physical_robot_verified": false
+    },
+    {
+      "id": "smart-utility-meter",
+      "method": "Historical English report appendix firmware transcribed and compiled against a host Arduino mock; title page separately credits the English author and joint Arabic summary.",
+      "functional_checks_passed": 12,
+      "historical_defects_reproduced": 3,
+      "unexpected_failures": 0,
+      "physical_hardware_verified": false,
+      "individual_implementation_contribution_verified": false
+    },
+    {
+      "id": "alfa-laval",
+      "method": "Archive integrity, resource XML parsing and verbatim source-derived SQL statements executed in an in-memory SQLite database with synthetic rows.",
+      "handwritten_java_files": 45,
+      "resource_xml": {
+        "passed": 49,
+        "total": 49
+      },
+      "sqlite_schemas": {
+        "passed": 13,
+        "total": 13
+      },
+      "synthetic_insert_read_delete": {
+        "passed": 13,
+        "total": 13
+      },
+      "android_runtime_verified": false
+    }
+  ]
+}
