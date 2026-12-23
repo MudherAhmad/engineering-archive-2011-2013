@@ -1,12 +1,18 @@
 # Engineering Archive · 2011–2013
 
-Historical engineering case studies of Mudher Ahmad. This private repository records the original project evidence, authorship, and modern verification limits. It is not a claim that legacy systems remain production-ready.
+**Mudher Ahmad · historical engineering case studies**
 
-## Projects
+Recovering original, dated engineering work and verifying what still runs today. The projects below cover embedded devices, web services, desktop visualization and mobile data collection. Verification is separate from historical participation and from production deployment.
 
-- **Smart House (2011)** — archived university project report on Java web services and embedded Arduino devices, jointly authored.
-- **Indoor positioning (2011)** — Digital Signal Processing group laptop presentation for visualizing indoor robot motion.
-- **Smart Utility Meter (2011–2012)** — historical English and Arabic documents; the Arabic summary credits Mudher as a co-author. The individual implementation contribution must be confirmed before making a stronger claim.
-- **Alfa Laval (2013)** — archived Java Android prototype for industrial equipment location and registration.
+| Case study | Evidence and 2026 verification |
+|---|---|
+| [Smart House (2011)](smart-house/README.md) | Co-authored degree-project report and Arduino source; host mock: 22/24 checks passed, two historical defects |
+| [Indoor positioning (2011)](indoor-positioning/README.md) | Group B laptop presentation GUI; original Swing components compiled and exercised offline: 5/5 checks |
+| [Smart Utility Meter (2011–2012)](smart-utility-meter/README.md) | Joint Arabic summary and separately authored English technical report; appendix firmware host mock: 12 checks passed, three defects reproduced |
+| [Alfa Laval / Industrial machine reporting (2013)](alfa-laval/README.md) | Two original Android Java projects; 49/49 resource XML and 13/13 SQLite schema and synthetic CRUD checks; Android app not run |
 
-Original archives are retained separately in private storage. This repository will contain newly written engineering reports, not the original client or co-authored source, private diagrams, credentials, or third-party assets. Public visibility and media sharing require review and approval. No current production or hardware operation is implied.
+## Verification boundaries
+
+All modern component checks used synthetic data and isolated environments. No old external service, original APK or physical installation was accessed. The historical projects were collaborative; individual responsibilities are not extrapolated from recovered artifacts. The original source archives, joint academic reports and third-party material are preserved privately and are **not included in this repository**. These newly written reports disclose the evidence and limitations without private data. No commercial or current production claim is made.
+
+Portfolio: [Mudher Ahmad](https://mudher-ahmad-portfolio.altemimiahmed779.chatgpt.site/)
